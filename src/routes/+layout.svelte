@@ -10,6 +10,8 @@
 	import { wishlist } from '#lib/wishlist.svelte.ts';
 	import type { LayoutProps } from './$types';
 
+	const REPO = 'https://github.com/DavidM42/plattenspieler-reparatur-catalog';
+
 	let { data, children }: LayoutProps = $props();
 
 	onMount(() => {
@@ -39,6 +41,7 @@
 			<a class="list num needs-js" href={href('/merkliste')}
 				>{m.wishlist()}{#if wishlist.count}{' '}<strong>{wishlist.count}</strong>{/if}</a
 			>
+			<a href={REPO} target="_blank" rel="noopener">GitHub<span class="sr-only"> ({m.new_tab()})</span></a>
 			<LanguageSwitch />
 		</div>
 	</div>
@@ -105,7 +108,7 @@
 		padding-block: 0.125rem;
 	}
 
-	.list:hover {
+	.actions > a:hover {
 		color: var(--on-deck);
 		text-decoration-thickness: 2px;
 	}

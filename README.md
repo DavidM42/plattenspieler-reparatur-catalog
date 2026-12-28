@@ -60,7 +60,7 @@ from the current catalog when the list is opened. The small order surcharge and 
 ## Updates
 
 `.github/workflows/pages.yml` rebuilds the site every night at 00:07 German time and publishes it to GitHub Pages.
-It also runs on every push to `main` and manually via "Run workflow". If the shop is unreachable, the run fails and
+It also runs on every push to `master` and manually via "Run workflow". If the shop is unreachable, the run fails and
 the previous site stays online.
 
 When something has changed in the shop, the workflow commits `daten/preise.csv`, so the Git history of that file
@@ -71,4 +71,4 @@ repositories after 60 days without activity. If nothing changes for 30 days, the
 
 1. Create a public GitHub repository (Pages for private repositories requires a paid plan).
 2. Before the first push, go to Settings → Pages and select "GitHub Actions" as the source.
-3. Push to the `main` branch.
+3. Push to the `master` branch.

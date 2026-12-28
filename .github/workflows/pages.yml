@@ -6,7 +6,7 @@ on:
     - cron: '7 0 * * *'
       timezone: 'Europe/Berlin'
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:

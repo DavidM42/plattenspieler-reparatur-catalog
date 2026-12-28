@@ -1,6 +1,7 @@
 <script lang="ts">
+	import CatalogStatus from './CatalogStatus.svelte';
 	import LinkedText from './LinkedText.svelte';
-	import { formatDate, formatPrice } from '#lib/format.ts';
+	import { formatPrice } from '#lib/format.ts';
 	import { SHIPPING_FROM, SMALL_ORDER_FEE, SMALL_ORDER_LIMIT } from '#lib/order.ts';
 	import { m } from '#lib/paraglide/messages.js';
 
@@ -39,7 +40,7 @@
 				/>
 			</p>
 			{#if generatedAt}
-				<p>{m.data_as_of()} <time datetime={generatedAt}>{formatDate(generatedAt)}</time></p>
+				<CatalogStatus {generatedAt} />
 			{/if}
 		</section>
 	</div>

@@ -3,6 +3,7 @@
 	import { afterNavigate, beforeNavigate, goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { cachedIndex, loadIndex } from '#lib/catalog-client.ts';
+	import CatalogStatus from '#lib/components/CatalogStatus.svelte';
 	import ModelOverview from '#lib/components/ModelOverview.svelte';
 	import ModelPicker from '#lib/components/ModelPicker.svelte';
 	import PartList from '#lib/components/PartList.svelte';
@@ -156,6 +157,7 @@
 </svelte:head>
 
 <h1>{m.home_heading()}</h1>
+<CatalogStatus generatedAt={data.generatedAt} />
 {#if getLocale() !== 'de'}<p class="muted intro">{m.german_parts_note()}</p>{/if}
 
 <form class="panel needs-js" role="search" onsubmit={(e) => (e.preventDefault(), writeUrl())}>
