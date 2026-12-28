@@ -1,0 +1,222 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"site_name": "Thorens Parts List",
+	"site_tagline": "Unofficial search aid for plattenspieler-reparatur.de",
+	"skip_to_content": "Skip to content",
+	"language": "Language",
+	"back_to_search": "All turntables and search",
+	"part_count": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{count} part",
+				"form=*": "{count} parts"
+			}
+		}
+	],
+	"count_of": "{count} of {total}",
+	"turntable": "Turntable",
+	"turntables": "Turntables",
+	"tonearm": "Tonearm",
+	"tonearms": "Tonearms",
+	"category": "Category",
+	"categories": "Categories",
+	"hide_soldout": "Hide sold-out parts",
+	"hide_soldout_count": "Hide sold-out parts ({count})",
+	"on_request": "Price on request",
+	"last_one": "Last one / remaining stock",
+	"article_numbers": "Item no. {numbers}",
+	"home_heading": "Find Thorens spare parts",
+	"home_description": "Search {parts} for {models} Thorens turntables by model, category, item number or keyword. With links to the shop plattenspieler-reparatur.de.",
+	"search": "Search",
+	"search_placeholder": "Part, item number, tonearm",
+	"all_categories": "All categories",
+	"only_without_model": "Only parts without a stated model",
+	"search_noscript": "Search and filters need JavaScript. The lists by turntable and category work without it.",
+	"tonearms_hint": "For many tonearm parts the shop only states the tonearm, not the turntable.",
+	"all_parts": "All parts",
+	"parts_for": "Parts for {model}",
+	"parts_without_model": "Parts without a stated model",
+	"results": "Results",
+	"loading_list": "{parts}, loading the list",
+	"reset_filters": "Reset filters",
+	"model_overview_link": "{model} overview",
+	"load_failed": "The parts list could not be loaded.",
+	"try_again": "Try again",
+	"show_more": "Show more",
+	"no_results": "No part matches this selection.",
+	"search_without_filters": "Search “{query}” without other filters ({count})",
+	"search_hint": "Shorter or German words find more, for example “lager” (bearing).",
+	"unassigned_match": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{count} part without a stated model also matches your search",
+				"form=*": "{count} parts without a stated model also match your search"
+			}
+		}
+	],
+	"unassigned_browse": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "Browse {count} part without a stated model",
+				"form=*": "Browse {count} parts without a stated model"
+			}
+		}
+	],
+	"picker_placeholder": "e.g. TD 160 or 126 MK3",
+	"picker_clear": "Clear selection {model}",
+	"picker_none": "No model found. The full-text search might help.",
+	"picker_matches": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{n} model matches",
+				"form=*": "{n} models match"
+			}
+		}
+	],
+	"model_heading": "Spare parts for Thorens {model}",
+	"model_description": "{parts} for the Thorens {model}: {categories}. With prices, item numbers and links to the shop.",
+	"model_siblings": "More from the range {series}",
+	"original_tonearms": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "Original tonearm:",
+				"form=*": "Original tonearms:"
+			}
+		}
+	],
+	"original_tonearms_note": "Parts for it are included in the list. Check that your turntable still has this arm.",
+	"model_rest": "Not listed? If you have a different tonearm, [search by tonearm]. There are also [{parts} without a stated model].",
+	"model_rest_no_arm": "Not listed? No original tonearm is recorded for this turntable, so try to [search by tonearm]. There are also [{parts} without a stated model].",
+	"category_title": "{category}: Thorens spare parts",
+	"category_description": "{parts} in the category {category} for Thorens turntables, with prices, item numbers and links to the shop.",
+	"category_source": "Compiled from [the shop’s page], last changed there on {date}.",
+	"category_others": "Other categories",
+	"narrow_list": "Narrow down the list",
+	"narrow_placeholder": "e.g. belt or 6834049",
+	"none_here": "No part matches.",
+	"show_all_parts": "Show all parts",
+	"categories_on_page": "Categories on this page",
+	"more_models": "+ {count} more",
+	"enlarge_image": "Enlarge image:",
+	"show_less": "Show less",
+	"show_full_text": "Show full text",
+	"fits_via_tonearm": "Fits via the tonearm",
+	"fits": "For",
+	"fits_also": "Also for",
+	"fitted_on": "fitted to",
+	"fitted_also_on": "also fitted to",
+	"without_model": "No model stated",
+	"formerly": "Was",
+	"soldout": "Sold out",
+	"note_part": "Add to list",
+	"choose_variant": "Choose version",
+	"variants_noted": "{count} versions on your list",
+	"quantity": "Quantity",
+	"quantity_of": "Quantity: {part}",
+	"one_less": "One less",
+	"one_more": "One more",
+	"remove_from_list": "Remove from the list",
+	"said_added": "{part} added to the list",
+	"said_quantity": "Quantity {n}",
+	"said_removed": "“{part}” removed.",
+	"said_cleared": "List cleared.",
+	"said_restored": "Restored",
+	"wishlist": "My list",
+	"wishlist_noscript": "The list needs JavaScript.",
+	"undo": "Undo",
+	"wishlist_empty": "Nothing here yet. Use “Add to list” on a part to put it here. The list is only stored in this browser.",
+	"wishlist_stale": "Prices could not be updated. The list shows them as they were when you added the parts.",
+	"view_at_shop": "view at the shop, opens in a new tab",
+	"variant": "Version",
+	"add_variant": "Add another version",
+	"gone": "No longer listed, not included in the total",
+	"soldout_excluded": "Sold out, not included in the total",
+	"remove": "Remove",
+	"each": "{price} each",
+	"costs": "Costs",
+	"goods": "Parts",
+	"small_order_fee": "Small order surcharge",
+	"shipping": "Shipping (Germany)",
+	"from_price": "from {price}",
+	"free": "free",
+	"estimated_total": "Estimated total",
+	"unpriced": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "Plus one part with its price on request.",
+				"form=*": "Plus {n} parts with prices on request."
+			}
+		}
+	],
+	"fee_hint": "No surcharge from {limit}. You are {missing} short.",
+	"no_free_shipping": "Shipping is charged even above {limit}: dust covers, plinths, styli, preamplifiers and power supplies are excluded from free shipping.",
+	"copy_list": "Copy as parts list",
+	"copied": "Copied. You can now paste the list into your email.",
+	"copy_failed": "The browser blocked copying. The text is selected below, please copy it by hand.",
+	"show_text": "Show text",
+	"order_disclaimer": "Nothing is ordered here. The shop’s invoice is binding, and shipping depends on the parcel size. The shop currently does not ship to other EU countries.",
+	"prices_as_of": "Prices as of {date}.",
+	"how_to_order": "How to order",
+	"clear_list": "Clear list",
+	"footer_order": "The shop has no online checkout. Orders are placed by email, with billing and delivery address. Orders below {limit} carry a {fee} surcharge, shipping starts at {shipping}.",
+	"footer_order_link": "The shop’s ordering information (in German)",
+	"footer_about_heading": "About this site",
+	"footer_about": "Private, unofficial search aid, not affiliated with the shop. Data, prices and images belong to [plattenspieler-reparatur.de]. Only the information there is binding.",
+	"data_as_of": "Data as of",
+	"error_not_found_title": "Page not found",
+	"error_title": "Error",
+	"error_not_found": "This page does not exist",
+	"error_heading": "That did not work",
+	"error_not_found_text": "The model or category is not (or no longer) listed.",
+	"error_text": "The page could not be loaded. Please reload it or try again later.",
+	"error_back": "To the search and turntable selection",
+	"view_on_shop": "View on {shop}",
+	"new_tab": "opens in a new tab",
+	"german_parts_note": "Part names and descriptions are the shop’s original German texts. Common English search terms such as “belt” or “dust cover” work too.",
+	"copied_text_note": "The copied list is in German because it is meant for the email to the German shop."
+}

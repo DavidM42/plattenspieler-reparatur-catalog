@@ -1,0 +1,222 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"site_name": "Thorens-Teileliste",
+	"site_tagline": "Inoffizielle Suchhilfe für plattenspieler-reparatur.de",
+	"skip_to_content": "Zum Inhalt springen",
+	"language": "Sprache",
+	"back_to_search": "Alle Plattenspieler und Suche",
+	"part_count": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{count} Teil",
+				"form=*": "{count} Teile"
+			}
+		}
+	],
+	"count_of": "{count} von {total}",
+	"turntable": "Plattenspieler",
+	"turntables": "Plattenspieler",
+	"tonearm": "Tonarm",
+	"tonearms": "Tonarme",
+	"category": "Teilegruppe",
+	"categories": "Teilegruppen",
+	"hide_soldout": "Ausverkaufte ausblenden",
+	"hide_soldout_count": "Ausverkaufte ausblenden ({count})",
+	"on_request": "Preis auf Anfrage",
+	"last_one": "Letztes Stück / Restbestand",
+	"article_numbers": "Art.-Nr. {numbers}",
+	"home_heading": "Thorens-Ersatzteile suchen",
+	"home_description": "{parts} für {models} Thorens-Plattenspieler durchsuchbar: nach Modell, Teilegruppe, Artikelnummer oder Stichwort. Mit Links zum Anbieter plattenspieler-reparatur.de.",
+	"search": "Suche",
+	"search_placeholder": "Teil, Artikelnummer, Tonarm",
+	"all_categories": "Alle Teilegruppen",
+	"only_without_model": "Nur Teile ohne Modellangabe",
+	"search_noscript": "Suche und Filter brauchen JavaScript. Die Listen je Plattenspieler und Teilegruppe funktionieren auch ohne.",
+	"tonearms_hint": "Viele Tonarmteile nennen beim Anbieter nur den Tonarm, nicht den Plattenspieler.",
+	"all_parts": "Alle Teile",
+	"parts_for": "Teile für {model}",
+	"parts_without_model": "Teile ohne Modellangabe",
+	"results": "Treffer",
+	"loading_list": "{parts}, Liste wird geladen",
+	"reset_filters": "Filter zurücksetzen",
+	"model_overview_link": "Übersicht zum {model}",
+	"load_failed": "Die Teileliste konnte nicht geladen werden.",
+	"try_again": "Noch einmal versuchen",
+	"show_more": "Mehr anzeigen",
+	"no_results": "Kein Teil passt zu dieser Auswahl.",
+	"search_without_filters": "„{query}“ ohne weitere Filter suchen ({count})",
+	"search_hint": "Kürzere Wörter finden mehr, zum Beispiel „lager“ statt „Tellerlagersatz“.",
+	"unassigned_match": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{count} Teil ohne Modellangabe passt auch zur Suche",
+				"form=*": "{count} Teile ohne Modellangabe passen auch zur Suche"
+			}
+		}
+	],
+	"unassigned_browse": [
+		{
+			"declarations": [
+				"input n",
+				"input count",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{count} Teil ohne Modellangabe durchsuchen",
+				"form=*": "{count} Teile ohne Modellangabe durchsuchen"
+			}
+		}
+	],
+	"picker_placeholder": "z. B. TD 160 oder 126 MK3",
+	"picker_clear": "Auswahl {model} aufheben",
+	"picker_none": "Kein Modell gefunden. Vielleicht hilft die Volltextsuche weiter.",
+	"picker_matches": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "{n} Modell passt",
+				"form=*": "{n} Modelle passen"
+			}
+		}
+	],
+	"model_heading": "Ersatzteile für Thorens {model}",
+	"model_description": "{parts} für den Thorens {model}: {categories}. Mit Preisen, Artikelnummern und Link zum Anbieter.",
+	"model_siblings": "Weitere aus der Reihe {series}",
+	"original_tonearms": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "Serientonarm:",
+				"form=*": "Serientonarme:"
+			}
+		}
+	],
+	"original_tonearms_note": "Teile dafür sind in der Liste enthalten. Prüfe, ob auf deinem Gerät noch dieser Arm sitzt.",
+	"model_rest": "Nicht dabei? Mit anderem Tonarm hilft die [Suche nach Tonarm]. Außerdem gibt es [{parts} ohne Modellangabe].",
+	"model_rest_no_arm": "Nicht dabei? Für dieses Gerät ist kein Serientonarm hinterlegt. Dann hilft die [Suche nach Tonarm]. Außerdem gibt es [{parts} ohne Modellangabe].",
+	"category_title": "{category}: Thorens-Ersatzteile",
+	"category_description": "{parts} der Gruppe {category} für Thorens-Plattenspieler, mit Preisen, Artikelnummern und Link zum Anbieter.",
+	"category_source": "Zusammengestellt aus [der Seite des Anbieters], dort zuletzt geändert am {date}.",
+	"category_others": "Weitere Teilegruppen",
+	"narrow_list": "Liste eingrenzen",
+	"narrow_placeholder": "z. B. Riemen oder 6834049",
+	"none_here": "Kein Teil passt dazu.",
+	"show_all_parts": "Alle Teile zeigen",
+	"categories_on_page": "Teilegruppen auf dieser Seite",
+	"more_models": "+ {count} weitere",
+	"enlarge_image": "Bild vergrößern:",
+	"show_less": "Weniger anzeigen",
+	"show_full_text": "Ganzen Text anzeigen",
+	"fits_via_tonearm": "Passt über den Tonarm",
+	"fits": "Für",
+	"fits_also": "Auch für",
+	"fitted_on": "verbaut auf",
+	"fitted_also_on": "auch verbaut auf",
+	"without_model": "Ohne Modellangabe",
+	"formerly": "Früher",
+	"soldout": "Ausverkauft",
+	"note_part": "Merken",
+	"choose_variant": "Ausführung wählen",
+	"variants_noted": "{count} Ausführungen gemerkt",
+	"quantity": "Anzahl",
+	"quantity_of": "Anzahl: {part}",
+	"one_less": "Eins weniger",
+	"one_more": "Eins mehr",
+	"remove_from_list": "Von der Merkliste entfernen",
+	"said_added": "{part} gemerkt",
+	"said_quantity": "Anzahl {n}",
+	"said_removed": "„{part}“ entfernt.",
+	"said_cleared": "Merkliste geleert.",
+	"said_restored": "Wiederhergestellt",
+	"wishlist": "Merkliste",
+	"wishlist_noscript": "Die Merkliste braucht JavaScript.",
+	"undo": "Rückgängig",
+	"wishlist_empty": "Noch nichts gemerkt. Mit „Merken“ an einem Teil kommt es auf diese Liste. Sie bleibt nur in diesem Browser gespeichert.",
+	"wishlist_stale": "Preise konnten nicht abgeglichen werden, die Liste zeigt den Stand vom Merken.",
+	"view_at_shop": "beim Anbieter ansehen, neuer Tab",
+	"variant": "Ausführung",
+	"add_variant": "Weitere Ausführung hinzufügen",
+	"gone": "Nicht mehr im Verzeichnis, nicht mitgerechnet",
+	"soldout_excluded": "Ausverkauft, nicht mitgerechnet",
+	"remove": "Entfernen",
+	"each": "je {price}",
+	"costs": "Kosten",
+	"goods": "Artikel",
+	"small_order_fee": "Mindermengenzuschlag",
+	"shipping": "Versand (Deutschland)",
+	"from_price": "ab {price}",
+	"free": "kostenlos",
+	"estimated_total": "Voraussichtlich",
+	"unpriced": [
+		{
+			"declarations": [
+				"input n",
+				"local form = n: plural"
+			],
+			"selectors": [
+				"form"
+			],
+			"match": {
+				"form=one": "Dazu kommt ein Artikel mit Preis auf Anfrage.",
+				"form=*": "Dazu kommen {n} Artikel mit Preis auf Anfrage."
+			}
+		}
+	],
+	"fee_hint": "Der Zuschlag entfällt ab {limit}. Es fehlen noch {missing}.",
+	"no_free_shipping": "Trotz mehr als {limit} fällt Versand an: Hauben, Zargen, Nadeln, Vorverstärker und Netzteile sind vom kostenlosen Versand ausgenommen.",
+	"copy_list": "Als Teileliste kopieren",
+	"copied": "Kopiert. Du kannst die Liste jetzt in deine E-Mail einfügen.",
+	"copy_failed": "Der Browser hat das Kopieren blockiert. Der Text ist unten markiert, kopiere ihn von Hand.",
+	"show_text": "Text ansehen",
+	"order_disclaimer": "Hier wird nichts bestellt. Verbindlich ist die Rechnung des Anbieters, der Versand hängt von der Paketgröße ab. In andere EU-Länder verschickt er derzeit nicht.",
+	"prices_as_of": "Preise vom {date}.",
+	"how_to_order": "So wird bestellt",
+	"clear_list": "Merkliste leeren",
+	"footer_order": "Der Anbieter hat keinen Onlineshop. Bestellungen gehen per E-Mail an ihn, mit Rechnungs- und Lieferadresse. Unter {limit} Bestellwert kommen {fee} Mindermengenzuschlag dazu, Versand ab {shipping}.",
+	"footer_order_link": "Bestellhinweise des Anbieters",
+	"footer_about_heading": "Über diese Seite",
+	"footer_about": "Private, inoffizielle Suchhilfe ohne Verbindung zum Anbieter. Daten, Preise und Bilder gehören [plattenspieler-reparatur.de]. Verbindlich ist allein, was dort steht.",
+	"data_as_of": "Stand der Daten:",
+	"error_not_found_title": "Seite nicht gefunden",
+	"error_title": "Fehler",
+	"error_not_found": "Diese Seite gibt es nicht",
+	"error_heading": "Das hat nicht geklappt",
+	"error_not_found_text": "Das Modell oder die Teilegruppe steht nicht (mehr) im Verzeichnis.",
+	"error_text": "Die Seite konnte nicht geladen werden. Bitte neu laden oder später noch einmal versuchen.",
+	"error_back": "Zur Suche und Plattenspielerauswahl",
+	"view_on_shop": "Auf {shop} ansehen",
+	"new_tab": "neuer Tab",
+	"german_parts_note": "Die Namen und Beschreibungen der Teile sind die Originaltexte des Anbieters.",
+	"copied_text_note": "Die Liste ist für die E-Mail an den Anbieter gedacht."
+}
